@@ -185,7 +185,7 @@ class _SearchAppBar extends StatelessWidget {
           const CircleAvatar(
             radius: 22,
             backgroundColor: Colors.white24,
-            backgroundImage: AssetImage('assets/images/profile/profile.jpg'),
+            backgroundImage: AssetImage('assets/images/profile/profile.PNG'),
           ),
         ],
       ),
@@ -548,11 +548,11 @@ class _AdCard {
 }
 
 const _adCards = <_AdCard>[
-  _AdCard('assets/images/cards/best_seafood.jpg', isAd: true),
-  _AdCard('assets/images/cards/fresh_juice.webp'),
+  _AdCard('assets/images/cards/bay_sach_jrok.png', isAd: true),
+  _AdCard('assets/images/cards/loklak.png'),
   // --- 2 additional cards ---
-  _AdCard('assets/images/cards/pizza_house.jpg', isAd: true),
-  _AdCard('assets/images/cards/coffee_time.webp'),
+  _AdCard('assets/images/cards/milktea.png', isAd: true),
+  _AdCard('assets/images/cards/nom_banh_jok.png'),
 ];
 
 class _AdGrid extends StatelessWidget {

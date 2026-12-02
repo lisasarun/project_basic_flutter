@@ -58,7 +58,6 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/images/services/
     - assets/images/promos/
     - assets/images/cards/
     - assets/images/profile/
